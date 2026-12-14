@@ -1,4 +1,53 @@
 {
-  "note": "建 GitHub 仓后回填 commit/PR/DOI 锚点；当前全为占位",
-  "anchors": []
+  "note": "tier-0 active + tier-1 building 的真实 HEAD 锚点；tier-2 仍 proposed",
+  "anchors": [
+    {
+      "repo": "petro-templates",
+      "head": "398e893bb87b883bffdd77548fd7bdaa13b5d922",
+      "url": "https://github.com/yimeng2026/petro-templates",
+      "at": "2026-12-14T17:19:29Z"
+    },
+    {
+      "repo": "petro-registry",
+      "head": "77357a2e57e4cc730fe3b7235f518d0ccd3d8170",
+      "url": "https://github.com/yimeng2026/petro-registry",
+      "at": "2026-12-14T17:19:31Z"
+    },
+    {
+      "repo": "petro-crosswalk",
+      "head": "392bdd6e712df9e7810cab0d802853c201bc2ec5",
+      "url": "https://github.com/yimeng2026/petro-crosswalk",
+      "at": "2026-12-14T17:19:55Z"
+    },
+    {
+      "repo": "petro-index",
+      "head": "4ff5a1129f3094525d47bc5a6d036360a7f54bf0",
+      "url": "https://github.com/yimeng2026/petro-index",
+      "at": "2026-12-14T17:19:56Z"
+    },
+    {
+      "repo": "petro-lignin-aromatics",
+      "head": "48e84e93e80b09fdcb08576a4967453ab8a9db0a",
+      "url": "https://github.com/yimeng2026/petro-lignin-aromatics",
+      "at": "2026-12-14T17:19:58Z"
+    },
+    {
+      "repo": "petro-co2-utilization",
+      "head": "198db448ffab1a5f260148ad9671156c3aaa8997",
+      "url": "https://github.com/yimeng2026/petro-co2-utilization",
+      "at": "2026-12-14T17:20:00Z"
+    },
+    {
+      "repo": "petro-ptx-modeling",
+      "head": "8b8d3660a1196875aa8b027d24df8f2442d3617e",
+      "url": "https://github.com/yimeng2026/petro-ptx-modeling",
+      "at": "2026-12-14T17:20:01Z"
+    },
+    {
+      "repo": "petro-plastic-recycling",
+      "head": "9b53ac49be43179872cd4d93b9a8cf5101d835f9",
+      "url": "https://github.com/yimeng2026/petro-plastic-recycling",
+      "at": "2026-12-14T17:20:03Z"
+    }
+  ]
 }
