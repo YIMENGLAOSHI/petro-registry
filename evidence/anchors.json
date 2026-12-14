@@ -1,5 +1,5 @@
 {
-  "note": "tier-0 active(4) + tier-1/2 building(8)；全部 12 仓已上线",
+  "note": "tier-0 active(4)+tier-1 building(4)+tier-2 building(4)",
   "anchors": [
     {
       "repo": "petro-templates",
@@ -60,6 +60,18 @@
       "head": "88d4dc0dad15e59101617ccbd3287ba754eba175",
       "url": "https://github.com/yimeng2026/petro-geothermal",
       "at": "2026-12-14T17:31:26Z"
+    },
+    {
+      "repo": "petro-saf",
+      "head": "f4b00915d3e6343ae9bcb9583e19b4b3a6c62174",
+      "url": "https://github.com/yimeng2026/petro-saf",
+      "at": "2026-12-14T18:09:49Z"
+    },
+    {
+      "repo": "petro-bio-platform",
+      "head": "1b12781dd9f2c5b0062269ae68120c12883488f8",
+      "url": "https://github.com/yimeng2026/petro-bio-platform",
+      "at": "2026-12-14T18:09:50Z"
     }
   ]
 }
