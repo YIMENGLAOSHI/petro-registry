@@ -16,9 +16,9 @@ P 系运营层：16 仓状态机 + 可开工判定，复用 garden-registry 列�
 `proposed → building → active → archived`
 
 ## 当前
-- active：petro-templates / petro-registry / petro-crosswalk / petro-index（tier-0）
-- building：tier-1 产业空白仓
-- proposed：tier-2 已有产业仓
+- active：petro-templates / petro-registry / petro-crosswalk / petro-index（tier-0，4 仓）
+- building：tier-1 / tier-2 全部 12 仓（见 `data/repos.csv`）
+- proposed：暂无
 
 ## 关联
 [garden-registry](https://github.com/yimeng2026/garden-registry)（母法） · [petro-index](https://github.com/yimeng2026/petro-index)
