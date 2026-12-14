@@ -65,28 +65,28 @@
       "tier": "1",
       "kind": "能量/还原",
       "purpose": "金属燃料(铁/铝)闭环还原低碳工艺+LCA/TEA",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-mes-photosynthesis",
       "tier": "1",
       "kind": "还原/平台",
       "purpose": "微生物电合成/人工光合 放大工程+电子-碳速率基准",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-dac-cu",
       "tier": "1",
       "kind": "元素/系统",
       "purpose": "DAC→燃料/化学品(DACCU)真实产业链+成本模型",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-mda",
       "tier": "1",
       "kind": "反应平台",
       "purpose": "甲烷无氧芳构化 催化剂连续再生+动力学/寿命数据集",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-green-h2-nh3",
@@ -122,5 +122,5 @@
     "merge": false,
     "publish": false
   },
-  "live_count": 12
+  "live_count": 16
 }

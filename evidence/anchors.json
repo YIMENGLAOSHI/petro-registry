@@ -1,5 +1,5 @@
 {
-  "note": "tier-0 active(4)+tier-1 building(4)+tier-2 building(4)",
+  "note": "P系 16 仓全部上线(tier0 active4 + tier1/2 building)",
   "anchors": [
     {
       "repo": "petro-templates",
@@ -72,6 +72,30 @@
       "head": "1b12781dd9f2c5b0062269ae68120c12883488f8",
       "url": "https://github.com/yimeng2026/petro-bio-platform",
       "at": "2026-12-14T18:09:50Z"
+    },
+    {
+      "repo": "petro-mes-photosynthesis",
+      "head": "a5c85a23c80b0b8f8ad777571aa47bc44198d104",
+      "url": "https://github.com/yimeng2026/petro-mes-photosynthesis",
+      "at": "2026-12-14T18:12:32Z"
+    },
+    {
+      "repo": "petro-mda",
+      "head": "28d36831ed05fdbc4546add671018d2043bac4b7",
+      "url": "https://github.com/yimeng2026/petro-mda",
+      "at": "2026-12-14T18:12:35Z"
+    },
+    {
+      "repo": "petro-dac-cu",
+      "head": "6dc217cf6af7ebb0cf9a0d7da0ce76d639513f0f",
+      "url": "https://github.com/yimeng2026/petro-dac-cu",
+      "at": "2026-12-14T18:12:36Z"
+    },
+    {
+      "repo": "petro-metal-fuel",
+      "head": "e51b3966c4682eac6ed138bd55096e07d6c05655",
+      "url": "https://github.com/yimeng2026/petro-metal-fuel",
+      "at": "2026-12-14T18:12:37Z"
     }
   ]
 }
