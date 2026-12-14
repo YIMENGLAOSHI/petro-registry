@@ -107,14 +107,14 @@
       "tier": "2",
       "kind": "反应平台",
       "purpose": "糖/呋喃/油脂平台分子 PLA/PHA/FDCA/HMF 基准",
-      "state": "building"
+      "state": "proposed"
     },
     {
       "name": "petro-saf",
       "tier": "2",
       "kind": "产品",
       "purpose": "可持续航空燃料多路线 LCA/TEA 对比",
-      "state": "building"
+      "state": "proposed"
     }
   ],
   "gating": {
@@ -122,5 +122,5 @@
     "merge": false,
     "publish": false
   },
-  "live_count": 12
+  "live_count": 10
 }
