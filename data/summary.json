@@ -93,28 +93,28 @@
       "tier": "2",
       "kind": "元素/还原",
       "purpose": "绿氢/绿氨 产业基准+可复用核算(复用为主)",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-geothermal",
       "tier": "2",
       "kind": "能量",
       "purpose": "地热梯级利用/EGS 工程基准+选址判据",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-bio-platform",
       "tier": "2",
       "kind": "反应平台",
       "purpose": "糖/呋喃/油脂平台分子 PLA/PHA/FDCA/HMF 基准",
-      "state": "proposed"
+      "state": "building"
     },
     {
       "name": "petro-saf",
       "tier": "2",
       "kind": "产品",
       "purpose": "可持续航空燃料多路线 LCA/TEA 对比",
-      "state": "proposed"
+      "state": "building"
     }
   ],
   "gating": {
@@ -122,5 +122,5 @@
     "merge": false,
     "publish": false
   },
-  "live_count": 8
+  "live_count": 12
 }

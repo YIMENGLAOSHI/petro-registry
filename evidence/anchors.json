@@ -1,5 +1,5 @@
 {
-  "note": "tier-0 active + tier-1 building 的真实 HEAD 锚点；tier-2 仍 proposed",
+  "note": "tier-0 active(4) + tier-1/2 building(8)；全部 12 仓已上线",
   "anchors": [
     {
       "repo": "petro-templates",
@@ -48,6 +48,18 @@
       "head": "9b53ac49be43179872cd4d93b9a8cf5101d835f9",
       "url": "https://github.com/yimeng2026/petro-plastic-recycling",
       "at": "2026-12-14T17:20:03Z"
+    },
+    {
+      "repo": "petro-green-h2-nh3",
+      "head": "1ed13a09ce6e26ca191271e47e095bc060bcecf0",
+      "url": "https://github.com/yimeng2026/petro-green-h2-nh3",
+      "at": "2026-12-14T17:31:25Z"
+    },
+    {
+      "repo": "petro-geothermal",
+      "head": "88d4dc0dad15e59101617ccbd3287ba754eba175",
+      "url": "https://github.com/yimeng2026/petro-geothermal",
+      "at": "2026-12-14T17:31:26Z"
     }
   ]
 }
