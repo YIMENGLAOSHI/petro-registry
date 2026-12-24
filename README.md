@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **📌 仓库状态** · 🟢 活跃(active) · `CSV/JSON` · 生成 2026-12-14 · **工程线**
-> 🏠 [yimeng2026](https://github.com/yimeng2026) ｜ 🗂 [garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [garden-registry](https://github.com/yimeng2026/garden-registry)
+> 🏠 [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI) ｜ 🗂 [garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 ## 一句话
 P 系运营层：16 仓状态机 + 可开工判定，复用 garden-registry 列口径。
@@ -21,4 +21,4 @@ P 系运营层：16 仓状态机 + 可开工判定，复用 garden-registry 列�
 - proposed：暂无
 
 ## 关联
-[garden-registry](https://github.com/yimeng2026/garden-registry)（母法） · [petro-index](https://github.com/yimeng2026/petro-index)
+[garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)（母法） · [petro-index](https://github.com/YIMENGLAOSHI/petro-index)
