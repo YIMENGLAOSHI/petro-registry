@@ -17,9 +17,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLUMNS = ["name", "tier", "kind", "axis", "purpose", "state", "n_files", "n_commits",
            "n_prs", "n_issues", "size_kb", "stars", "forks", "language", "created_at",
-           "pushed_at", "readme_size", "out_links", "in_links"]
+           "pushed_at", "readme_size", "out_links", "in_links", "evidence"]
 STATES = ["proposed", "building", "active", "archived"]
 TIERS = ["0", "1", "2"]
+EV_LEVELS = ["infrastructure", "unregistered", "internally_consistent",
+             "numerically_reproduced", "externally_validated", "pilot_demonstrated"]
 
 errors = []
 
@@ -50,6 +52,8 @@ def main():
     check(not bad_tier, "tier 越界：%s" % bad_tier)
     bad_state = sorted(set(r["state"] for r in rows) - set(STATES))
     check(not bad_state, "state 越界：%s" % bad_state)
+    bad_ev = sorted(set(r["evidence"] for r in rows) - set(EV_LEVELS))
+    check(not bad_ev, "evidence 越界：%s" % bad_ev)
 
     summary = load_json("data/summary.json")
     srepos = summary.get("repos", [])
